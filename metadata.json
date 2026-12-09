@@ -1,0 +1,6 @@
+{
+  "name": "Lark & Crumb — Artisanal Bakery & Espresso Bar",
+  "description": "Small-batch sourdough, laminated French pastry, and single-origin espresso baked and brewed fresh daily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
